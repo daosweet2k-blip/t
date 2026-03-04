@@ -1,0 +1,7 @@
+{
+  "name": "8/3 Treasure Hunter",
+  "description": "A festive photo challenge game for International Women's Day using Gemini AI to judge challenges.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

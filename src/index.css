@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-pink-soft: #FFF0F5;
+  --color-pink-hot: #FF69B4;
+  --color-pink-deep: #C71585;
+}
+
+body {
+  background-color: var(--color-pink-soft);
+  color: #333;
+}
